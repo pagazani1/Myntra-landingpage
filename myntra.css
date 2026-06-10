@@ -8,9 +8,6 @@
 body{
     background:white;
 }
-
-/* NAVBAR */
-
 header{
     height:80px;
     display:flex;
@@ -38,8 +35,6 @@ nav a{
     font-size:14px;
     font-weight:bold;
 }
-
-/* SEARCH BAR */
 
 .search-bar{
     display:flex;
@@ -75,8 +70,6 @@ nav a{
     cursor:pointer;
 }
 
-/* OFFER BANNER */
-
 .offer-banner{
     width:80%;
     margin:30px auto;
@@ -100,9 +93,6 @@ nav a{
     width:100%;
     border-radius:5px;
 }
-
-/* CATEGORY SECTION */
-
 .heading{
     text-align:center;
     margin-top:40px;
